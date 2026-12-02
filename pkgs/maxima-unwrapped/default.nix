@@ -15,7 +15,9 @@
   expat,
   fontconfig,
   freetype,
+  zstd,
   libGL,
+  aws-lc,
   autoPatchelfHook,
   makeWrapper,
   fetchurl,
@@ -55,11 +57,11 @@
     toolchain
     autoPatchelfHook
     makeWrapper
+    pkg-config
   ];
 
   buildInputs = [
     protobuf
-    pkg-config
     expat
     fontconfig
     freetype
@@ -71,6 +73,8 @@
     libxrandr
     wayland
     libxkbcommon
+    zstd.dev
+    aws-lc.dev
   ];
 
   checkFlags = [

@@ -4,6 +4,8 @@
   fetchFromGitHub,
   pkg-config,
   protobuf,
+  zstd,
+  aws-lc,
   pkgsBuildHost,
   autoPatchelfHook,
   makeBinaryWrapper,
@@ -32,11 +34,13 @@
     toolchain
     autoPatchelfHook
     makeBinaryWrapper
+    pkg-config
   ];
 
   buildInputs = [
     protobuf
-    pkg-config
+    zstd.dev
+    aws-lc.dev
   ];
 
   cargoBuildFlags = [
