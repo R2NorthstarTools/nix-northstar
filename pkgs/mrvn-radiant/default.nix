@@ -3,7 +3,7 @@
   fetchgit,
   makeDesktopItem,
   # libs
-  pcre,
+  pcre2,
   libsysprof-capture,
   qt6,
   libGL,
@@ -49,7 +49,7 @@ stdenv.mkDerivation rec {
   ];
 
   buildInputs = [
-    pcre
+    pcre2
     libsysprof-capture
 
     qt6.qtbase.dev
